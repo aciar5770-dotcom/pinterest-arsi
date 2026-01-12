@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Pinterest Lucu ✨</title>
+    <style>
+        /* Mengatur font dan tampilan dasar */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Navigasi Simpel */
+        header {
+            text-align: center;
+            padding: 20px 0;
+            color: #e60023; /* Merah Pinterest */
+        }
+
+        /* Container Utama Grid */
+        .pin-container {
+            column-count: 4; /* Jumlah kolom */
+            column-gap: 15px;
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Styling Kartu Gambar */
+        .pin-card {
+            display: inline-block;
+            width: 100%;
+            background-color: white;
+            border-radius: 16px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            cursor: zoom-in;
+        }
+
+        .pin-card:hover {
+            transform: scale(1.02);
+            filter: brightness(90%);
+        }
+
+        .pin-card img {
+            width: 100%;
+            display: block;
+        }
+
+        .pin-info {
+            padding: 12px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* Responsif untuk HP */
+        @media (max-width: 800px) {
+            .pin-container { column-count: 2; }
+        }
+
+        @media (max-width: 500px) {
+            .pin-container { column-count: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>✨ My Aesthetic Board ✨</h1>
+        <p>Inspirasi harian buat kamu yang lucu!</p>
+    </header>
+
+    <div class="pin-container">
+        <div class="pin-card">
+            <img src="https://picsum.photos/300/400?random=1" alt="Cute 1">
+            <div class="pin-info">Self Care Sunday 🌸</div>
+        </div>
+
+        <div class="pin-card">
+            <img src="https://picsum.photos/300/500?random=2" alt="Cute 2">
+            <div class="pin-info">Aesthetic Room Idea ☁️</div>
+        </div>
+
+        <div class="pin-card">
+            <img src="https://picsum.photos/300/300?random=3" alt="Cute 3">
+            <div class="pin-info">Healthy Breakfast 🍓</div>
+        </div>
+
+        <div class="pin-card">
+            <img src="https://picsum.photos/300/450?random=4" alt="Cute 4">
+            <div class="pin-info">OOTD Gemas ✨</div>
+        </div>
+
+        <div class="pin-card">
+            <img src="https://picsum.photos/300/350?random=5" alt="Cute 5">
+            <div class="pin-info">Study Goals 📚</div>
+        </div>
+
+        <div class="pin-card">
+            <img src="https://picsum.photos/300/600?random=6" alt="Cute 6">
+            <div class="pin-info">Cat Lover Life 🐾</div>
+        </div>
+
+        <div class="pin-card">
+            <img src="https://picsum.photos/300/420?random=7" alt="Cute 7">
+            <div class="pin-info">Sky Aesthetic ☁️</div>
+        </div>
+    </div>
+
+</body>
+</html>
